@@ -1,7 +1,7 @@
 # UAP Sistem Operasi — Simulasi Main Memory & Mass Storage Management
 Disusun untuk memenuhi tugas Ujian Akhir Praktikum (UAP) Sistem Operasi
 
-Disusun Oleh :
+Disusun Oleh :<br>
 Gusti Made Michael Mahatma (2517051003)<br>
 Habiburahman Al Qomairi (2517051004)<br>
 Khalid Al Hafidza (2517051021)<br>
